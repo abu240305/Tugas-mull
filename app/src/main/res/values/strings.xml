@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Tugas1Mull</string>
+
+    <string-array name="pilihan_jurusan">
+        <item>Teknik Informatika</item>
+        <item>Sistem Informasi</item>
+        <item>Manajemen Informatika</item>
+        <item>Bisnis Digital</item>
+        <item>Rekayasa Perangkat Lunak</item>
+    </string-array>
+</resources>
